@@ -1,0 +1,33 @@
+Logo credits
+
+Angular artwork by the Angular team at Google, distributed unmodified under
+Creative Commons Attribution 4.0 International.
+Source: https://angular.dev/press-kit
+Artwork: https://github.com/angular/angular/tree/main/adev/src/assets/images/home
+License: https://creativecommons.org/licenses/by/4.0/
+
+The Python name and logo are trademarks of the Python Software Foundation.
+Source: https://www.python.org/community/logos/
+Usage policy: https://www.python.org/psf/trademarks/
+
+React icon source and public domain notice:
+https://commons.wikimedia.org/wiki/File:React-icon.svg
+
+Kubernetes, Istio, and OpenTelemetry artwork is from the CNCF artwork repository.
+The logos link to their respective projects.
+Source: https://github.com/cncf/artwork
+Usage policy: https://www.linuxfoundation.org/legal/trademark-usage
+
+Quarkus artwork is from the project's official brand kit.
+The profile is independent of the Commonhaus Foundation and the Quarkus project.
+Neither organization endorses the profile.
+Source: https://quarkus.io/brand/
+Usage policy: https://www.commonhaus.org/policies/trademark-policy/#websites
+
+Apache Camel, Apache Hadoop, Apache HBase, Apache Kafka, and their project logos
+are trademarks or registered trademarks of the Apache Software Foundation.
+The artwork is distributed unmodified under the Apache License, Version 2.0.
+The logos link to their respective projects.
+Sources: https://www.apache.org/logos/ https://camel.apache.org/ https://hbase.apache.org/
+Usage policy: https://www.apache.org/foundation/marks/
+License: apache-license.txt
